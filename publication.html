@@ -26,7 +26,7 @@
   <section class="publication-filter-panel" aria-labelledby="publication-filter-heading">
     <div class="publication-filter-summary">
       <h2 id="publication-filter-heading">Filter by topic</h2>
-      <span id="publication-filter-count" aria-live="polite">13 papers</span>
+      <span id="publication-filter-count" aria-live="polite">15 papers</span>
     </div>
     <div class="publication-filter-level">
       <span class="publication-filter-label">Area</span>
@@ -64,8 +64,34 @@
   </section>
   <section class="complete-publications">
 
+      <div class="publication-entry" data-status="preprint" data-venue="PREPRINT" data-tags="Convex Optimization|High-order Optimization">
+        <h5 class="w3-opacity-off"><b>[1] Tight Lower Bounds under Matched High-Order Hölder Smoothness and Uniform Convexity</b></h5>
+        <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>Preprint <b>(2026)</b></h6>
+        <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i><b>Cedar Site Bai</b></h6>
+        <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-convex">Convex Optimization</span><span class="paper-tag tag-high-order">High-order Optimization</span></div>
+        <button type="button" class="w3-round link-button" onclick="window.open('https://arxiv.org/pdf/2611.05527')"><b>PDF</b></button>
+        <button type="button" class="collapsible w3-round link-button"><b>Abstract</b></button>
+        <div class="content">
+          <p>In this paper, we provide tight lower bounds for minimizing high-order Hölder-smooth and uniformly convex functions when their orders match. Specifically, we consider functions whose $p^{th}$-order derivatives are Hölder continuous with degree $\nu$ and parameter $H$, and that are uniformly convex with degree $q$ and parameter $\sigma$. When these orders match, namely, $q = p + \nu$, we show that any deterministic algorithm with access to derivatives up to order $p$ requires $\Omega\left(\left(\frac{H}{\sigma}\right)^{\frac{2}{3(p+\nu)-2}}\log\frac{\Delta_0}{\epsilon}\right)$ oracle calls to reduce an initial optimality gap of $\Delta_0$ to $\epsilon$. This matches the corresponding upper bound and establishes a higher-order uniformly convex counterpart to Nesterov's classical first-order lower bound for strongly convex functions. Rather than directly generalizing Nesterov's classical quadratic-chain construction, we develop a multiscale phase-wise construction that preserves previous oracle responses while maintaining global Hölder smoothness and uniform convexity. Our result resolves the matched case left open by existing lower bounds for the two asymmetric regimes.</p>
+        </div>
+        <br>
+      </div>
+
+      <div class="publication-entry" data-status="preprint" data-venue="PREPRINT" data-tags="Computer Vision|Robotics|LLM Uncertainty Estimation">
+        <h5 class="w3-opacity-off"><b>[2] Surrogate Uncertainty for Black-box Visual Grounding</b></h5>
+        <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>Preprint <b>(2026)</b></h6>
+        <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i>Hanbo Zhang, Tianrun Hu, <b>Cedar Site Bai</b>, Anxing Xiao, David Hsu</h6>
+        <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-computer-vision">Computer Vision</span><span class="paper-tag tag-robotics">Robotics</span><span class="paper-tag tag-llm-uncertainty">LLM Uncertainty Estimation</span></div>
+        <button type="button" class="w3-round link-button" onclick="window.open('https://arxiv.org/pdf/2610.39798')"><b>PDF</b></button>
+        <button type="button" class="collapsible w3-round link-button"><b>Abstract</b></button>
+        <div class="content">
+          <p>Visual grounding is crucial for robots to understand language instructions with visual observations. This paper addresses the problem of visual grounding uncertainties, where a robot uses a black-box vision-language model (VLM) to ground free-form natural-language instructions to target objects. Prevailing methods derive uncertainty from the VLM itself. Yet, outputs of the VLM, e.g., generated uncertainties, are from the same parameters and structures producing the predictions, and inherit the bias. We give a formal Bayesian definition of the problem that treats the VLM prediction as an observation. An external surrogate Bayesian model then quantifies per-query uncertainty over a local neighborhood of a held-out calibration set, decomposed into aleatoric and epistemic components. A hierarchical retrieval across input modalities realizes a compact joint-space neighborhood, mitigating the curse of dimensionality. The estimator further integrates with conformal prediction or model-based planning for active visual grounding, where robots are allowed to take verbal or physical actions to ground targets. Across grounding benchmarks and state-of-the-art VLMs, it consistently improves both calibration and task performance. On a real Fetch robot under open-world instructions, it enables principled trade-offs between confident action and information gathering, substantially improving robustness.</p>
+        </div>
+        <br>
+      </div>
+
       <div class="publication-entry" data-status="preprint" data-venue="PREPRINT" data-tags="AI Safety|Computer Vision|Composite Optimization|Non-Euclidean Optimization|LLM Post-training|Reinforcement Learning">
-        <h5 class="w3-opacity-off"><b>[1] Spectral Saliency for Machine Unlearning</b></h5>
+        <h5 class="w3-opacity-off"><b>[3] Spectral Saliency for Machine Unlearning</b></h5>
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>Preprint <b>(2026)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i><b>Cedar Site Bai</b>, Amber Yijia Zheng, Raymond A. Yeh, Brian Bullins</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-ai-safety">AI Safety</span><span class="paper-tag tag-computer-vision">Computer Vision</span><span class="paper-tag tag-composite">Composite Optimization</span><span class="paper-tag tag-non-euclidean">Non-Euclidean Optimization</span><span class="paper-tag tag-llm-post-training">LLM Post-training</span><span class="paper-tag tag-reinforcement-learning">Reinforcement Learning</span></div>
@@ -78,7 +104,7 @@
       </div>
 
       <div class="publication-entry" data-venue="NeurIPS 2026" data-tags="Stochastic Optimization|Nonconvex Optimization|Non-Euclidean Optimization|LLM Pretraining">
-        <h5 class="w3-opacity-off"><b>[2] Can Entry-Wise Clipping Give Spectral Control of Stochastic Gradients?</b></h5>
+        <h5 class="w3-opacity-off"><b>[4] Can Entry-Wise Clipping Give Spectral Control of Stochastic Gradients?</b></h5>
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>Conference on Neural Information Processing Systems <b>(NeurIPS 2026)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i>Zitao Song, <b>Cedar Site Bai</b>, Zhe Zhang, Brian Bullins, David F. Gleich</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-stochastic">Stochastic Optimization</span><span class="paper-tag tag-nonconvex">Nonconvex Optimization</span><span class="paper-tag tag-non-euclidean">Non-Euclidean Optimization</span><span class="paper-tag tag-llm">LLM Pretraining</span></div>
@@ -91,11 +117,12 @@
       </div>
 
       <div class="publication-entry" data-venue="CIKM 2026" data-tags="LLM Post-training|LLM Uncertainty Estimation|Reinforcement Learning|Recommendation">
-        <h5 class="w3-opacity-off"><b>[3] Ask to Be Sure: Informative Interactions for Confident Multi-Turn LLM Recommendation</b></h5>
+        <h5 class="w3-opacity-off"><b>[5] Ask to Be Sure: Informative Interactions for Confident Multi-Turn LLM Recommendation</b></h5>
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>The 35th ACM International Conference on Information and Knowledge Management <b>(CIKM 2026)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i><b>Cedar Site Bai</b>, Duanshun Li, Zhenyu Liao, Sheikh Sarwar, Huiyuan Chen, Yuan Chen, Changhe Yuan, Haiyang Zhang, Qilin Qi</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-llm-post-training">LLM Post-training</span><span class="paper-tag tag-llm-uncertainty">LLM Uncertainty Estimation</span><span class="paper-tag tag-reinforcement-learning">Reinforcement Learning</span><span class="paper-tag tag-recommendation">Recommendation</span></div>
         <button type="button" class="w3-round link-button" onclick="window.open('https://arxiv.org/pdf/2608.15949')"><b>PDF</b></button>
+        <button type="button" class="w3-round link-button" onclick="window.open('assets/posters/CIKM2026_Ask_to_Be_Sure_A0_Poster.pdf')"><b>Poster</b></button>
         <button type="button" class="collapsible w3-round link-button"><b>Abstract</b></button>
         <div class="content">
           <p>Recent advances in large language models (LLMs) have enabled their use as conversational recommender systems (CRS), demonstrating strong recommendation accuracy and natural dialogue. However, guiding multi-turn interactions to elicit user preferences effectively remains challenging. Existing approaches either use separate reinforcement learning agents with templated interactions or optimize for interactivity judged by another LLM, without measuring how much useful information is actually gained. We propose a new approach that quantifies the effectiveness of each interaction by the reduction in the assistant’s uncertainty, measured via entropy over recommendations. We apply this entropy reduction as a reward—without relying on ground-truth recommendations, which are often unavailable in real-world scenarios—to fine-tune the LLM, enabling strategic interaction generation. Empirical results with supervised fine-tuning (SFT) and direct preference optimization (DPO) on the INSPIRED and ReDial datasets show that our method improves both recommendation quality and conversational efficiency.</p>
@@ -104,7 +131,7 @@
       </div>
 
       <div class="publication-entry" data-venue="ICML 2026" data-tags="Stochastic Optimization|Nonconvex Optimization|LLM Pretraining">
-        <h5 class="w3-opacity-off"><b>[4] Decoupling Variance and Scale-Invariant Updates in Adaptive Gradient Descent for Unified Vector and Matrix Optimization</b></h5>
+        <h5 class="w3-opacity-off"><b>[6] Decoupling Variance and Scale-Invariant Updates in Adaptive Gradient Descent for Unified Vector and Matrix Optimization</b></h5>
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>The 43rd International Conference on Machine Learning <b>(ICML 2026)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i>Zitao Song, <b>Cedar Site Bai</b>, Zhe Zhang, Brian Bullins, David F. Gleich</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-stochastic">Stochastic Optimization</span><span class="paper-tag tag-nonconvex">Nonconvex Optimization</span><span class="paper-tag tag-llm">LLM Pretraining</span></div>
@@ -127,7 +154,7 @@
         <video controls="controls" loop="loop" preload="metadata" width="15%" src="HTRPO_image/fetch_slide.mp4"
           type="video/mp4" style="float:right;margin:5px">Your browser does not support the video tag.</video> -->
         <!-- <img src="dccnn_image/FeDualEx.png" width="27%" style="float:right;"> -->
-        <h5 class="w3-opacity-off"><b>[5] Model Immunization from a Condition Number Perspective </b></h5>
+        <h5 class="w3-opacity-off"><b>[7] Model Immunization from a Condition Number Perspective </b></h5>
         <h6 class="w3-text-black"><span class="highlight"><i class="fa fa-flag fa-fw w3-margin-right"></i>[Oral, Top 1%]</span> The 42nd International Conference on Machine Learning <b>(ICML 2025)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i>Amber Yijia Zheng*, <b>Cedar Site Bai*</b>, Brian Bullins, Raymond A. Yeh</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-ai-safety">AI Safety</span><span class="paper-tag tag-computer-vision">Computer Vision</span><span class="paper-tag tag-composite">Composite Optimization</span></div>
@@ -164,7 +191,7 @@
         <video controls="controls" loop="loop" preload="metadata" width="15%" src="HTRPO_image/fetch_slide.mp4"
           type="video/mp4" style="float:right;margin:5px">Your browser does not support the video tag.</video> -->
         <!-- <img src="dccnn_image/FeDualEx.png" width="27%" style="float:right;"> -->
-        <h5 class="w3-opacity-off"><b>[6] Stacey: Promoting Stochastic Steepest Descent via Accelerated \(\ell_p\)-Smooth Nonconvex Optimization </b></h5>
+        <h5 class="w3-opacity-off"><b>[8] Stacey: Promoting Stochastic Steepest Descent via Accelerated \(\ell_p\)-Smooth Nonconvex Optimization </b></h5>
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>The 42nd International Conference on Machine Learning <b>(ICML 2025)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i>Xinyu Luo*, <b>Cedar Site Bai*</b>, Bolian Li*, Petros Drineas, Ruqi Zhang, Brian Bullins</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-convex">Convex Optimization</span><span class="paper-tag tag-stochastic">Stochastic Optimization</span><span class="paper-tag tag-nonconvex">Nonconvex Optimization</span><span class="paper-tag tag-non-euclidean">Non-Euclidean Optimization</span><span class="paper-tag tag-llm">LLM Pretraining</span></div>
@@ -190,7 +217,7 @@
         <video controls="controls" loop="loop" preload="metadata" width="15%" src="HTRPO_image/fetch_slide.mp4"
           type="video/mp4" style="float:right;margin:5px">Your browser does not support the video tag.</video> -->
         <!-- <img src="dccnn_image/FeDualEx.png" width="27%" style="float:right;"> -->
-        <h5 class="w3-opacity-off"><b>[7] Faster Acceleration for Steepest Descent</b></h5>
+        <h5 class="w3-opacity-off"><b>[9] Faster Acceleration for Steepest Descent</b></h5>
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>The 38th Annual Conference on Learning Theory <b>(COLT 2025)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i><b>Cedar Site Bai</b>, Brian Bullins</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-convex">Convex Optimization</span><span class="paper-tag tag-non-euclidean">Non-Euclidean Optimization</span></div>
@@ -224,7 +251,7 @@
         <video controls="controls" loop="loop" preload="metadata" width="15%" src="HTRPO_image/fetch_slide.mp4"
           type="video/mp4" style="float:right;margin:5px">Your browser does not support the video tag.</video> -->
         <img src="dccnn_image/lowerbound.png" width="27%" style="float:right;">
-        <h5 class="w3-opacity-off"><b>[8] Tight Lower Bounds under Asymmetric High-Order Hölder Smoothness and Uniform Convexity</b></h5>
+        <h5 class="w3-opacity-off"><b>[10] Tight Lower Bounds under Asymmetric High-Order Hölder Smoothness and Uniform Convexity</b></h5>
         <h6 class="w3-text-black"><span class="highlight"><i class="fa fa-flag fa-fw w3-margin-right"></i>[Oral, Top 1.8%]</span> The 13th International Conference on Learning Representations <b>(ICLR 2025)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i><b>Cedar Site Bai</b>, Brian Bullins</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-convex">Convex Optimization</span><span class="paper-tag tag-high-order">High-order Optimization</span></div>
@@ -263,7 +290,7 @@
         <video controls="controls" loop="loop" preload="metadata" width="15%" src="HTRPO_image/fetch_slide.mp4"
           type="video/mp4" style="float:right;margin:5px">Your browser does not support the video tag.</video> -->
         <img src="dccnn_image/FeDualEx.png" width="25%" style="float:right;">
-        <h5 class="w3-opacity-off"><b>[9] Local Composite Saddle Point Optimization</b></h5>
+        <h5 class="w3-opacity-off"><b>[11] Local Composite Saddle Point Optimization</b></h5>
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>The 12th International Conference on Learning Representations <b>(ICLR 2024)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i><b>Site Bai</b>, Brian Bullins</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-convex">Convex Optimization</span><span class="paper-tag tag-stochastic">Stochastic Optimization</span><span class="paper-tag tag-distributed">Distributed Optimization</span><span class="paper-tag tag-saddle-point">Saddle Point Optimization</span><span class="paper-tag tag-composite">Composite Optimization</span><span class="paper-tag tag-ai-safety">AI Safety</span></div>
@@ -310,7 +337,7 @@
         <video controls="controls" loop="loop" preload="metadata" width="15%" src="HTRPO_image/fetch_slide.mp4"
           type="video/mp4" style="float:right;margin:5px">Your browser does not support the video tag.</video> -->
         <img src="dccnn_image/dccnn.png" width="35%" style="float:right;">
-        <h5 class="w3-opacity-off"><b>[10] On the Dual Problem of Convexified Convolutional Neural Networks</b></h5>
+        <h5 class="w3-opacity-off"><b>[12] On the Dual Problem of Convexified Convolutional Neural Networks</b></h5>
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>Transactions on Machine Learning Research <b>(TMLR 2024)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i><b>Site Bai</b>, Chuyang Ke, Jean Honorio</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-convex">Convex Optimization</span></div>
@@ -336,7 +363,7 @@
           type="video/mp4" style="float:right;margin:5px">Your browser does not support the video tag.</video>
         <video controls="controls" loop="loop" preload="metadata" width="15%" src="HTRPO_image/fetch_slide.mp4"
           type="video/mp4" style="float:right;margin:5px">Your browser does not support the video tag.</video>
-        <h5 class="w3-opacity-off"><b>[11] Hindsight Trust Region Policy Optimization</b></h5>
+        <h5 class="w3-opacity-off"><b>[13] Hindsight Trust Region Policy Optimization</b></h5>
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>The 30th International Joint Conference on Artificial Intelligence <b>(IJCAI 2021)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i>Hanbo Zhang, <b>Site Bai</b>, Xuguang
           Lan, David Hsu, Nanning Zheng</h6>
@@ -369,7 +396,7 @@
       <div class="publication-entry" data-venue="IROS 2019" data-tags="Computer Vision|Robotics">
         <img src="Robot_image/roi.jpg" width="9%" style="float:right;">
         <img src="Robot_image/cover.jpg" width="10%" style="float:right; margin-right: 10px">
-        <h5 class="w3-opacity-off"><b>[12] ROI-based Robotic Grasp Detection for Object Overlapping Scenes</b></h5>
+        <h5 class="w3-opacity-off"><b>[14] ROI-based Robotic Grasp Detection for Object Overlapping Scenes</b></h5>
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>2019 IEEE/RSJ International Conference on Intelligent Robots and Systems <b>(IROS 2019)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i>Hanbo Zhang, Xuguang Lan, <b>Site Bai</b>, Xinwen Zhou, Zhiqiang Tian, Nanning Zheng</h6>
         <div class="paper-tags" aria-label="Research topics"><span class="paper-tag tag-computer-vision">Computer Vision</span><span class="paper-tag tag-robotics">Robotics</span></div>
@@ -388,7 +415,7 @@
       </div>
       <br>
       <div class="publication-entry" data-venue="IROS 2019" data-tags="Computer Vision|Robotics">
-        <h5 class="w3-opacity-off"><b>[13] A Multi-task Convolutional Neural Network for Autonomous Robotic Grasping in Object Stacking Scenes</b></h5>
+        <h5 class="w3-opacity-off"><b>[15] A Multi-task Convolutional Neural Network for Autonomous Robotic Grasping in Object Stacking Scenes</b></h5>
         <img src="Robot_image/relationship.JPG" width="20%" style="float:right; margin-top: 0.01%">
         <h6 class="w3-text-black"><i class="fa fa-flag fa-fw w3-margin-right"></i>2019 IEEE/RSJ International Conference on Intelligent Robots and Systems <b>(IROS 2019)</b></h6>
         <h6 class="w3-text-black"><i class="fa fa-users fa-fw w3-margin-right"></i>Hanbo Zhang, Xuguang Lan, <b>Site Bai</b>, Lipeng Wan, Chenjie Yang, Nanning Zheng</h6>
