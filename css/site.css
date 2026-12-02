@@ -99,6 +99,16 @@ p { margin: 0 0 15px; }
   font: 400 18px/1.25 Georgia, "Times New Roman", serif;
 }
 .role { margin: 0; color: #444; font-size: 14px; line-height: 1.45; }
+.brand-name { white-space: nowrap; }
+.brand-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  object-fit: contain;
+  vertical-align: -0.12em;
+}
+.brand-icon-youtube { width: 1.4em; }
+.brand-icon-padded { width: 1.15em; height: 1.15em; vertical-align: -0.2em; }
 .contact { margin: 13px 0 0; font-size: 13px; line-height: 1.6; }
 .identity-links {
   display: flex;
@@ -136,6 +146,12 @@ p { margin: 0 0 15px; }
   align-items: start;
   margin: 18px 0 5px;
   text-align: center;
+}
+.affiliations--current { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.affiliations--current .affiliation-date { white-space: normal; }
+
+@media (min-width: 721px) and (max-width: 1000px) {
+  .affiliations--current { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 .affiliation {
   min-width: 0;
